@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS idx_token ON revoked_token(token);
